@@ -1,0 +1,72 @@
+@media (min-width: 280px) and (max-width: 987px) {
+    .contint header {
+        width: 100%;
+    }
+    .contint header .fa-bars {
+        display: block;
+        margin-left: 10px;
+    }
+    .contint ul {
+        text-align: center;
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        left: 10px;
+        top: 30px;
+        transition: all .3s;
+        z-index: 5;
+        background: #fff !important;
+        box-shadow: 0 0 10px #eee;
+    }
+    .contint header ul a {
+        width: 100%;
+        height: fit-content;
+    }
+    .contint header ul a:hover {
+        background: var(--tow-color);
+    }
+    .contint header .btn1 {
+        margin-right: 10px;
+        padding: 3px 15px;
+    }
+    .content-box {
+        flex-direction: column;
+        text-align: center;
+        gap: 100px;
+    }
+    .content-box img {
+        margin-bottom: 50px;
+        width: 60%;
+        animation: none;
+    }
+    .content-box .content-box-text {
+        text-align: center;
+    }
+    .about {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 30px;
+        padding-top: 50px;
+    }
+    .about .about-text {
+        width: 100%;
+    }
+    .get form {
+        width: 80%;
+    }
+    .get-tow .get-box {
+        width: 80%;
+    }
+    .new-get form {
+        width: 80%;
+    }
+    .get-one .one-box {
+        width: 80%;
+    }
+    .about {
+        flex-direction: column;
+    }
+    .about img {
+        width: 80%;
+    }
+}
